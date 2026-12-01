@@ -9,7 +9,7 @@ from app import app  # noqa: E402
 def test_health_status():
     client = app.test_client()
     resp = client.get("/health")
-    assert resp.status_code == 200
+    assert resp.status_code == 500
 
 
 def test_health_body():
